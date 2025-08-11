@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amazon Prime Clone - Premium Streaming Service</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Top Navigation Bar -->
+  <header id="top-nav" class="bg-dark text-white py-3 border-bottom border-secondary">
+    <div class="container-fluid d-flex align-items-center gap-3">
+      <a class="navbar-brand text-white fw-bold d-flex align-items-center gap-2" href="#">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 2 7l10 5 10-5-10-5Zm0 7l10 5 10-5V4l-10 5Z"/></svg>
+        <span>prime</span>
+      </a>
+      <form class="flex-grow-1" role="search">
+        <div class="input-group">
+          <span class="input-group-text bg-secondary text-white border-0">All</span>
+          <input type="search" class="form-control" placeholder="Search Prime" aria-label="Search" />
+          <button class="btn btn-primary" type="submit">Search</button>
+        </div>
+      </form>
+      <nav class="d-none d-md-flex align-items-center gap-4">
+        <a href="#" class="link-light text-decoration-none small fw-500">Try for free</a>
+        <a href="#" class="link-light text-decoration-none small fw-500">EN</a>
+        <a href="#" class="btn btn-outline-light btn-sm">Sign In</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Secondary Navigation -->
+  <nav class="bg-black text-white">
+    <div class="container-fluid d-flex align-items-center overflow-auto gap-4 py-3 small">
+      <a class="link-light text-decoration-none fw-500" href="#">Home</a>
+      <a class="link-light text-decoration-none fw-500" href="#">Store</a>
+      <a class="link-light text-decoration-none fw-500" href="#">Live TV</a>
+      <a class="link-light text-decoration-none fw-500" href="#">Free with ads</a>
+      <a class="link-light text-decoration-none fw-500" href="#">Channels</a>
+      <a class="link-light text-decoration-none fw-500" href="#">Categories</a>
+      <a class="link-light text-decoration-none fw-500" href="#">My Stuff</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero position-relative text-white">
+      <div class="hero-bg"></div>
+      <div class="container py-5 position-relative" style="z-index:2;">
+        <div class="row align-items-end">
+          <div class="col-12 col-lg-6">
+            <h1 class="display-4 fw-bold mb-4">Watch movies, shows, and live sports</h1>
+            <p class="lead mb-4 fs-5">Included with Prime. Rent or buy new releases. Add premium channels — no cable required.</p>
+            <div class="d-flex gap-3 flex-wrap">
+              <a href="#" class="btn btn-primary btn-lg">Start your free trial</a>
+              <a href="#" class="btn btn-outline-light btn-lg">Rent or buy</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Continue Watching Section -->
+    <section class="container py-5">
+      <div class="section-header">
+        <h2>Continue watching</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+          <div class="card bg-dark text-white border-0 shadow-sm" style="height: 300px;">
+            <img src="openheimer.jpeg" class="card-img-top" alt="Oppenheimer" style="height: 250px; object-fit: cover;" />
+            <div class="card-body p-2">
+              <small class="text-muted">Oppenheimer</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+          <div class="card bg-dark text-white border-0 shadow-sm" style="height: 300px;">
+            <img src="jurassicworld.jpeg" class="card-img-top" alt="Jurassic World" style="height: 250px; object-fit: cover;" />
+            <div class="card-body p-2">
+              <small class="text-muted">Jurassic World</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+          <div class="card bg-dark text-white border-0 shadow-sm" style="height: 300px;">
+            <img src="war.jpeg" class="card-img-top" alt="War" style="height: 250px; object-fit: cover;" />
+            <div class="card-body p-2">
+              <small class="text-muted">War</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-sm-4 col-md-3 col-lg-2 d-none d-md-block">
+          <div class="card bg-dark text-white border-0 shadow-sm" style="height: 300px;">
+            <img src="tumbaad.jpeg" class="card-img-top" alt="Tumbaad" style="height: 250px; object-fit: cover;" />
+            <div class="card-body p-2">
+              <small class="text-muted">Tumbaad</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-sm-4 col-md-3 col-lg-2 d-none d-lg-block">
+          <div class="card bg-dark text-white border-0 shadow-sm" style="height: 300px;">
+            <img src="anyonebutyou.jpeg" class="card-img-top" alt="Anyone But You" style="height: 250px; object-fit: cover;" />
+            <div class="card-body p-2">
+              <small class="text-muted">Anyone But You</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-sm-4 col-md-3 col-lg-2 d-none d-lg-block">
+          <div class="card bg-dark text-white border-0 shadow-sm" style="height: 300px;">
+            <img src="kubera.jpeg" class="card-img-top" alt="Kubera" style="height: 250px; object-fit: cover;" />
+            <div class="card-body p-2">
+              <small class="text-muted">Kubera</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Premium Channels Section -->
+    <section class="container py-5">
+      <div class="premium-channels">
+        <div class="row g-5 align-items-center">
+          <div class="col-md-6">
+            <div class="section-header">
+              <h2 class="text-white">Premium Channels</h2>
+            </div>
+            <p class="text-light fs-5 mb-4">Only pay for the channels you want. Cancel anytime. Add premium content to your Prime membership.</p>
+            <div class="d-flex gap-3 flex-wrap mb-4">
+              <span class="channel-badge hbo">HBO Max</span>
+              <span class="channel-badge showtime">Showtime</span>
+              <span class="channel-badge starz">STARZ</span>
+              <span class="channel-badge paramount">Paramount+</span>
+            </div>
+            <div class="d-flex gap-3 flex-wrap">
+              <a href="#" class="btn btn-primary">Add Channels</a>
+              <a href="#" class="btn btn-outline-light">Learn More</a>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="row g-4">
+              <div class="col-6">
+                <div class="card bg-dark text-white border-0 shadow-sm" style="height: 200px;">
+                  <img src="marco.jpeg" class="card-img-top" alt="Marco" style="height: 150px; object-fit: cover;" />
+                  <div class="card-body p-2">
+                    <h6 class="text-white mb-1 fw-bold">Marco</h6>
+                    <small class="text-light">From $9.99/month</small>
+                  </div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="card bg-dark text-white border-0 shadow-sm" style="height: 200px;">
+                  <img src="littlehearts.jpeg" class="card-img-top" alt="Little Hearts" style="height: 150px; object-fit: cover;" />
+                  <div class="card-body p-2">
+                    <h6 class="text-white mb-1 fw-bold">Little Hearts</h6>
+                    <small class="text-light">From $7.99/month</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Content Section -->
+    <section class="container py-5">
+      <div class="section-header">
+        <h2>Trending Now</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+          <div class="card bg-dark text-white border-0 shadow-sm" style="height: 300px;">
+            <img src="single.jpeg" class="card-img-top" alt="Single" style="height: 250px; object-fit: cover;" />
+            <div class="card-body p-2">
+              <span class="badge bg-danger">New</span>
+              <small class="text-muted d-block mt-1">Single</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+          <div class="card bg-dark text-white border-0 shadow-sm" style="height: 300px;">
+            <img src="openheimer.jpeg" class="card-img-top" alt="Oppenheimer" style="height: 250px; object-fit: cover;" />
+            <div class="card-body p-2">
+              <span class="badge bg-warning">Popular</span>
+              <small class="text-muted d-block mt-1">Oppenheimer</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+          <div class="card bg-dark text-white border-0 shadow-sm" style="height: 300px;">
+            <img src="jurassicworld.jpeg" class="card-img-top" alt="Jurassic World" style="height: 250px; object-fit: cover;" />
+            <div class="card-body p-2">
+              <span class="badge bg-success">Exclusive</span>
+              <small class="text-muted d-block mt-1">Jurassic World</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-sm-4 col-md-3 col-lg-2 d-none d-md-block">
+          <div class="card bg-dark text-white border-0 shadow-sm" style="height: 300px;">
+            <img src="war.jpeg" class="card-img-top" alt="War" style="height: 250px; object-fit: cover;" />
+            <div class="card-body p-2">
+              <span class="badge bg-primary">Hot</span>
+              <small class="text-muted d-block mt-1">War</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-sm-4 col-md-3 col-lg-2 d-none d-lg-block">
+          <div class="card bg-dark text-white border-0 shadow-sm" style="height: 300px;">
+            <img src="tumbaad.jpeg" class="card-img-top" alt="Tumbaad" style="height: 250px; object-fit: cover;" />
+            <div class="card-body p-2">
+              <span class="badge bg-info">Trending</span>
+              <small class="text-muted d-block mt-1">Tumbaad</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-sm-4 col-md-3 col-lg-2 d-none d-lg-block">
+          <div class="card bg-dark text-white border-0 shadow-sm" style="height: 300px;">
+            <img src="anyonebutyou.jpeg" class="card-img-top" alt="Anyone But You" style="height: 250px; object-fit: cover;" />
+            <div class="card-body p-2">
+              <span class="badge bg-secondary">Featured</span>
+              <small class="text-muted d-block mt-1">Anyone But You</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- New Releases Section -->
+    <section class="container py-5">
+      <div class="section-header">
+        <h2>New Releases</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+          <div class="card bg-dark text-white border-0 shadow-sm" style="height: 300px;">
+            <img src="kubera.jpeg" class="card-img-top" alt="Kubera" style="height: 250px; object-fit: cover;" />
+            <div class="card-body p-2">
+              <span class="badge bg-success">Just Added</span>
+              <small class="text-muted d-block mt-1">Kubera</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+          <div class="card bg-dark text-white border-0 shadow-sm" style="height: 300px;">
+            <img src="marco.jpeg" class="card-img-top" alt="Marco" style="height: 250px; object-fit: cover;" />
+            <div class="card-body p-2">
+              <span class="badge bg-primary">New</span>
+              <small class="text-muted d-block mt-1">Marco</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+          <div class="card bg-dark text-white border-0 shadow-sm" style="height: 300px;">
+            <img src="littlehearts.jpeg" class="card-img-top" alt="Little Hearts" style="height: 250px; object-fit: cover;" />
+            <div class="card-body p-2">
+              <span class="badge bg-warning">Coming Soon</span>
+              <small class="text-muted d-block mt-1">Little Hearts</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-sm-4 col-md-3 col-lg-2 d-none d-md-block">
+          <div class="card bg-dark text-white border-0 shadow-sm" style="height: 300px;">
+            <img src="single.jpeg" class="card-img-top" alt="Single" style="height: 250px; object-fit: cover;" />
+            <div class="card-body p-2">
+              <span class="badge bg-info">Exclusive</span>
+              <small class="text-muted d-block mt-1">Single</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-sm-4 col-md-3 col-lg-2 d-none d-lg-block">
+          <div class="card bg-dark text-white border-0 shadow-sm" style="height: 300px;">
+            <img src="war.jpeg" class="card-img-top" alt="War" style="height: 250px; object-fit: cover;" />
+            <div class="card-body p-2">
+              <span class="badge bg-danger">Hot</span>
+              <small class="text-muted d-block mt-1">War</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-sm-4 col-md-3 col-lg-2 d-none d-lg-block">
+          <div class="card bg-dark text-white border-0 shadow-sm" style="height: 300px;">
+            <img src="tumbaad.jpeg" class="card-img-top" alt="Tumbaad" style="height: 250px; object-fit: cover;" />
+            <div class="card-body p-2">
+              <span class="badge bg-secondary">Popular</span>
+              <small class="text-muted d-block mt-1">Tumbaad</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <section class="footer-section text-light py-5 mt-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-6 col-md-3">
+            <h6>Browse</h6>
+            <ul class="list-unstyled small">
+              <li><a class="link-light text-decoration-none" href="#">Home</a></li>
+              <li><a class="link-light text-decoration-none" href="#">Store</a></li>
+              <li><a class="link-light text-decoration-none" href="#">Live TV</a></li>
+              <li><a class="link-light text-decoration-none" href="#">Free with ads</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-md-3">
+            <h6>Help</h6>
+            <ul class="list-unstyled small">
+              <li><a class="link-light text-decoration-none" href="#">Account</a></li>
+              <li><a class="link-light text-decoration-none" href="#">Devices</a></li>
+              <li><a class="link-light text-decoration-none" href="#">Support</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-md-3">
+            <h6>Channels</h6>
+            <ul class="list-unstyled small">
+              <li><a class="link-light text-decoration-none" href="#">HBO Max</a></li>
+              <li><a class="link-light text-decoration-none" href="#">Showtime</a></li>
+              <li><a class="link-light text-decoration-none" href="#">STARZ</a></li>
+              <li><a class="link-light text-decoration-none" href="#">Paramount+</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-md-3">
+            <h6>Connect</h6>
+            <ul class="list-unstyled small">
+              <li><a class="link-light text-decoration-none" href="#">Facebook</a></li>
+              <li><a class="link-light text-decoration-none" href="#">Twitter</a></li>
+              <li><a class="link-light text-decoration-none" href="#">Instagram</a></li>
+              <li><a class="link-light text-decoration-none" href="#">YouTube</a></li>
+            </ul>
+          </div>
+        </div>
+        <hr class="my-4" style="border-color: rgba(255,255,255,0.1);">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <span class="text-white-50 small">© 2025 Amazon Prime Clone (for educational use)</span>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <div class="d-flex gap-3 justify-content-md-end">
+              <a href="#" class="link-light text-decoration-none small">Privacy Policy</a>
+              <a href="#" class="link-light text-decoration-none small">Terms of Service</a>
+              <a href="#" class="link-light text-decoration-none small">Cookie Preferences</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Bootstrap JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  
+  <!-- Image Debug Script -->
+  <script>
+    // Debug script to check image loading
+    document.addEventListener('DOMContentLoaded', function() {
+      const images = document.querySelectorAll('img');
+      console.log('Total images found:', images.length);
+      
+      images.forEach((img, index) => {
+        console.log(`Image ${index + 1}:`, img.src, img.alt);
+        
+        // Test if image file exists
+        fetch(img.src)
+          .then(response => {
+            if (response.ok) {
+              console.log(`✅ Image file exists:`, img.src);
+            } else {
+              console.error(`❌ Image file not found:`, img.src);
+            }
+          })
+          .catch(error => {
+            console.error(`❌ Error checking image:`, img.src, error);
+          });
+        
+        img.addEventListener('load', function() {
+          console.log(`✅ Image loaded successfully:`, this.src);
+        });
+        
+        img.addEventListener('error', function() {
+          console.error(`❌ Image failed to load:`, this.src);
+        });
+      });
+    });
+  </script>
+</body>
+
+</html>
